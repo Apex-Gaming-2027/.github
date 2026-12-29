@@ -10,8 +10,8 @@
 Apex Gaming 2027 - top gaming software, boosters and performance tools - 2027 edition.
 
 ## Repositories
-- [Apex-Discord-Nitro-2027](https://github.com/Apex-Gaming-2027/Apex-Discord-Nitro-2027)
-- [Apex-Aim-Lab-2027](https://github.com/Apex-Gaming-2027/Apex-Aim-Lab-2027)
+- [Apex-Elden-Ring-2027](https://github.com/Apex-Gaming-2027/Apex-Elden-Ring-2027)
+- [Apex-GTA-V-2027](https://github.com/Apex-Gaming-2027/Apex-GTA-V-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
